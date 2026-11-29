@@ -37,3 +37,4 @@ Las tareas son 8
 #git add .
 #git commit -m "Practica2"
 #git push
+#combinaciones y permutaciones
