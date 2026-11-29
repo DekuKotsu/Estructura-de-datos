@@ -58,3 +58,4 @@ if resolver(tablero, 0 , n ):
     mostrar_tablero(tablero, n)
 else:
     print("No se encontro solucion")
+    
