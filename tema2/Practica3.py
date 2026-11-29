@@ -51,3 +51,4 @@ if (buscar_camino(0,0)) :
     print(f"Total de pasos: {len(camino)-1}")
 else:
     print("No se encontro camino") 
+    
