@@ -1,9 +1,6 @@
-
 import os
 os.system("cls")
-
 class TimSort:
-
     def ordenar_insercion(self, lista, inicio, final):
         for i in range(inicio + 1, final + 1):
             actual = lista[i]
@@ -55,11 +52,8 @@ class TimSort:
             tamaño_actual *= 2
         return lista
 
-
-# Programa principal
 numeros = [9, 3, 7, 1, 8, 2, 10, 5, 4, 6]
 
 tim = TimSort()
-
 print("Lista original:", numeros)
 print("Lista ordenada:", tim.ordenar(numeros))
